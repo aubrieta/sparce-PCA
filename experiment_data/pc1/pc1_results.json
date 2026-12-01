@@ -1,0 +1,716 @@
+{
+  "shape": [
+    24,
+    12
+  ],
+  "hospital_rows": [
+    8,
+    8,
+    8
+  ],
+  "nnz": 29,
+  "iterations": 20,
+  "operator_applications": 21,
+  "fractional_bits": 20,
+  "fixedpoint_bits": 48,
+  "ring_bits": 128,
+  "input_scale": 0.25,
+  "records": [
+    {
+      "seed": 7,
+      "variant": "dense",
+      "status": "passed",
+      "loading_vector": [
+        0.958652,
+        0.00738144,
+        -0.0126381,
+        0.0,
+        -0.0840435,
+        -0.103313,
+        0.0298939,
+        0.139781,
+        0.149667,
+        -0.115584,
+        -0.00827789,
+        -0.0822935
+      ],
+      "eigenvalue": 1.82918,
+      "accuracy": {
+        "alignment": 0.999999999994576,
+        "eigenvalue_relative_error": 3.910858232401073e-06,
+        "relative_residual": 2.788734041776776e-06,
+        "degenerate": false
+      },
+      "timers_seconds": {
+        "1": 0.000126,
+        "2": 0.00136,
+        "3": 0.007625,
+        "4": 0.010569,
+        "5": 0.004659,
+        "6": 0.163384,
+        "7": 0.000116,
+        "8": 0.189926
+      },
+      "matrix_kernel_seconds": 0.018194000000000002,
+      "pc1_region_seconds": 0.189926,
+      "process_wall_seconds": 0.4156583329895511,
+      "wall_clock_method": "concurrent blocking waitpid; maximum party completion timestamp",
+      "parties": [
+        {
+          "peak_rss_bytes": 23150592,
+          "sent_mb": 8.94418
+        },
+        {
+          "peak_rss_bytes": 23560192,
+          "sent_mb": 8.94398
+        },
+        {
+          "peak_rss_bytes": 23773184,
+          "sent_mb": 8.94398
+        }
+      ],
+      "source_verification": "results/public-kernel-confirmation/seed-7-density-0.1/pc1-check-dense/verification-rounding-v2.json",
+      "source_verification_sha256": "d80eaeb3bec92790ed0e5ccdc264daee7d73acae8d1f968db1055de0873cdcbc",
+      "mpc_source_sha256": "afb5a8132a2f9bf907225494383a7545e032c9f64abd38cbaea7551db261058b",
+      "mpspdz_revision": "f5f0cd2433c61d464666cbae19da16ac197d7a75"
+    },
+    {
+      "seed": 7,
+      "variant": "sparse_dot",
+      "status": "passed",
+      "loading_vector": [
+        0.958652,
+        0.00738239,
+        -0.0126371,
+        0.0,
+        -0.0840454,
+        -0.103316,
+        0.0298948,
+        0.139781,
+        0.149666,
+        -0.115583,
+        -0.0082798,
+        -0.0822945
+      ],
+      "eigenvalue": 1.82918,
+      "accuracy": {
+        "alignment": 0.9999999999959858,
+        "eigenvalue_relative_error": 3.910858232401073e-06,
+        "relative_residual": 1.936007188487084e-06,
+        "degenerate": false
+      },
+      "timers_seconds": {
+        "1": 0.000103,
+        "2": 0.001429,
+        "3": 0.004106,
+        "4": 0.005249,
+        "5": 0.005204,
+        "6": 0.164031,
+        "7": 0.000134,
+        "8": 0.182434
+      },
+      "matrix_kernel_seconds": 0.009355,
+      "pc1_region_seconds": 0.182434,
+      "process_wall_seconds": 0.39680912499898113,
+      "wall_clock_method": "concurrent blocking waitpid; maximum party completion timestamp",
+      "parties": [
+        {
+          "peak_rss_bytes": 23052288,
+          "sent_mb": 8.60947
+        },
+        {
+          "peak_rss_bytes": 23478272,
+          "sent_mb": 8.60928
+        },
+        {
+          "peak_rss_bytes": 23494656,
+          "sent_mb": 8.60928
+        }
+      ],
+      "source_verification": "results/public-kernel-confirmation/seed-7-density-0.1/pc1-check-sparse_dot/verification-rounding-v2.json",
+      "source_verification_sha256": "890f41edafb71f97446d073ce235d7cfd0b5a8e24901b08709b535a755930f5b",
+      "mpc_source_sha256": "afb5a8132a2f9bf907225494383a7545e032c9f64abd38cbaea7551db261058b",
+      "mpspdz_revision": "f5f0cd2433c61d464666cbae19da16ac197d7a75"
+    },
+    {
+      "seed": 7,
+      "variant": "sparse_grouped",
+      "status": "passed",
+      "loading_vector": [
+        0.958653,
+        0.00738239,
+        -0.0126371,
+        0.0,
+        -0.0840435,
+        -0.103315,
+        0.0298939,
+        0.13978,
+        0.149666,
+        -0.115583,
+        -0.0082798,
+        -0.0822964
+      ],
+      "eigenvalue": 1.82918,
+      "accuracy": {
+        "alignment": 0.999999999994904,
+        "eigenvalue_relative_error": 3.910858232401073e-06,
+        "relative_residual": 2.2072175466782618e-06,
+        "degenerate": false
+      },
+      "timers_seconds": {
+        "1": 6.9e-05,
+        "2": 0.001366,
+        "3": 0.012837,
+        "4": 0.012203,
+        "5": 0.005764,
+        "6": 0.155856,
+        "7": 0.000155,
+        "8": 0.190613
+      },
+      "matrix_kernel_seconds": 0.02504,
+      "pc1_region_seconds": 0.190613,
+      "process_wall_seconds": 0.39079512501484714,
+      "wall_clock_method": "concurrent blocking waitpid; maximum party completion timestamp",
+      "parties": [
+        {
+          "peak_rss_bytes": 23150592,
+          "sent_mb": 11.7528
+        },
+        {
+          "peak_rss_bytes": 22986752,
+          "sent_mb": 11.7526
+        },
+        {
+          "peak_rss_bytes": 23347200,
+          "sent_mb": 11.7526
+        }
+      ],
+      "source_verification": "results/public-kernel-confirmation/seed-7-density-0.1/pc1-check-sparse_grouped/verification-rounding-v2.json",
+      "source_verification_sha256": "e18fefa91b18fa9add2c455ed259de405c28e7674f68d222531d3ea94f44d96a",
+      "mpc_source_sha256": "afb5a8132a2f9bf907225494383a7545e032c9f64abd38cbaea7551db261058b",
+      "mpspdz_revision": "f5f0cd2433c61d464666cbae19da16ac197d7a75"
+    },
+    {
+      "seed": 7,
+      "variant": "sparse_scalar",
+      "status": "passed",
+      "loading_vector": [
+        0.958652,
+        0.00738049,
+        -0.0126381,
+        0.0,
+        -0.0840435,
+        -0.103316,
+        0.0298939,
+        0.139779,
+        0.149669,
+        -0.115585,
+        -0.0082798,
+        -0.0822945
+      ],
+      "eigenvalue": 1.82919,
+      "accuracy": {
+        "alignment": 0.99999999999355,
+        "eigenvalue_relative_error": 1.5560509244250389e-06,
+        "relative_residual": 2.9751448845570502e-06,
+        "degenerate": false
+      },
+      "timers_seconds": {
+        "1": 0.000111,
+        "2": 0.001367,
+        "3": 0.012526,
+        "4": 0.011705,
+        "5": 0.00564,
+        "6": 0.154804,
+        "7": 0.000144,
+        "8": 0.188871
+      },
+      "matrix_kernel_seconds": 0.024231000000000003,
+      "pc1_region_seconds": 0.188871,
+      "process_wall_seconds": 0.4150395420147106,
+      "wall_clock_method": "concurrent blocking waitpid; maximum party completion timestamp",
+      "parties": [
+        {
+          "peak_rss_bytes": 23412736,
+          "sent_mb": 11.7528
+        },
+        {
+          "peak_rss_bytes": 22659072,
+          "sent_mb": 11.7526
+        },
+        {
+          "peak_rss_bytes": 22511616,
+          "sent_mb": 11.7526
+        }
+      ],
+      "source_verification": "results/public-kernel-confirmation/seed-7-density-0.1/pc1-check-sparse_scalar/verification-rounding-v2.json",
+      "source_verification_sha256": "5ff7b5629f82b9543cc5d02ecfe35f355b59af73cbda857933f460359a213010",
+      "mpc_source_sha256": "afb5a8132a2f9bf907225494383a7545e032c9f64abd38cbaea7551db261058b",
+      "mpspdz_revision": "f5f0cd2433c61d464666cbae19da16ac197d7a75"
+    },
+    {
+      "seed": 17,
+      "variant": "dense",
+      "status": "passed",
+      "loading_vector": [
+        -0.364455,
+        -0.0603523,
+        0.0233412,
+        0.00906658,
+        -0.334572,
+        0.0,
+        -0.0151434,
+        0.148911,
+        -0.348878,
+        0.00146198,
+        -0.542649,
+        -0.558905
+      ],
+      "eigenvalue": 1.74397,
+      "accuracy": {
+        "alignment": 0.9999999999701783,
+        "eigenvalue_relative_error": 1.5613898566407214e-06,
+        "relative_residual": 3.91189439672863e-06,
+        "degenerate": false
+      },
+      "timers_seconds": {
+        "1": 0.000101,
+        "2": 0.001401,
+        "3": 0.006598,
+        "4": 0.009206,
+        "5": 0.004562,
+        "6": 0.152441,
+        "7": 0.00013,
+        "8": 0.17631
+      },
+      "matrix_kernel_seconds": 0.015804,
+      "pc1_region_seconds": 0.17631,
+      "process_wall_seconds": 0.4089444999990519,
+      "wall_clock_method": "legacy timeout polling; unsuitable for speedup claims",
+      "parties": [
+        {
+          "peak_rss_bytes": 22953984,
+          "sent_mb": 8.94418
+        },
+        {
+          "peak_rss_bytes": 23379968,
+          "sent_mb": 8.94398
+        },
+        {
+          "peak_rss_bytes": 23625728,
+          "sent_mb": 8.94398
+        }
+      ],
+      "source_verification": "results/public-kernel-clock-v2/seed-17-density-0.1/pc1-check-dense/verification-rounding-v2.json",
+      "source_verification_sha256": "19b3fb47e4d8f63fd4ff8061e1c33703e8b88393baa64a4203c33978e3907039",
+      "mpc_source_sha256": "afb5a8132a2f9bf907225494383a7545e032c9f64abd38cbaea7551db261058b",
+      "mpspdz_revision": "f5f0cd2433c61d464666cbae19da16ac197d7a75"
+    },
+    {
+      "seed": 17,
+      "variant": "sparse_dot",
+      "status": "passed",
+      "loading_vector": [
+        -0.364457,
+        -0.0603523,
+        0.0233393,
+        0.00906467,
+        -0.334575,
+        0.0,
+        -0.0151434,
+        0.148911,
+        -0.348877,
+        0.00146103,
+        -0.542648,
+        -0.558903
+      ],
+      "eigenvalue": 1.74397,
+      "accuracy": {
+        "alignment": 0.9999999999811622,
+        "eigenvalue_relative_error": 1.5613898566407214e-06,
+        "relative_residual": 3.268432330113647e-06,
+        "degenerate": false
+      },
+      "timers_seconds": {
+        "1": 8.7e-05,
+        "2": 0.001373,
+        "3": 0.003482,
+        "4": 0.00378,
+        "5": 0.005165,
+        "6": 0.148493,
+        "7": 0.000157,
+        "8": 0.163715
+      },
+      "matrix_kernel_seconds": 0.007261999999999999,
+      "pc1_region_seconds": 0.163715,
+      "process_wall_seconds": 0.4136682499956805,
+      "wall_clock_method": "legacy timeout polling; unsuitable for speedup claims",
+      "parties": [
+        {
+          "peak_rss_bytes": 22822912,
+          "sent_mb": 8.44534
+        },
+        {
+          "peak_rss_bytes": 23412736,
+          "sent_mb": 8.44515
+        },
+        {
+          "peak_rss_bytes": 23511040,
+          "sent_mb": 8.44515
+        }
+      ],
+      "source_verification": "results/public-kernel-clock-v2/seed-17-density-0.1/pc1-check-sparse_dot/verification-rounding-v2.json",
+      "source_verification_sha256": "996cb51569d74435d621bb09c28407052074900cec0f50adb23ebabe10fc50d9",
+      "mpc_source_sha256": "afb5a8132a2f9bf907225494383a7545e032c9f64abd38cbaea7551db261058b",
+      "mpspdz_revision": "f5f0cd2433c61d464666cbae19da16ac197d7a75"
+    },
+    {
+      "seed": 17,
+      "variant": "sparse_grouped",
+      "status": "passed",
+      "loading_vector": [
+        -0.364456,
+        -0.0603514,
+        0.0233393,
+        0.00906754,
+        -0.334573,
+        0.0,
+        -0.0151434,
+        0.148913,
+        -0.348878,
+        0.00146198,
+        -0.542649,
+        -0.558904
+      ],
+      "eigenvalue": 1.74397,
+      "accuracy": {
+        "alignment": 0.9999999999748539,
+        "eigenvalue_relative_error": 1.5613898566407214e-06,
+        "relative_residual": 3.7727731289626377e-06,
+        "degenerate": false
+      },
+      "timers_seconds": {
+        "1": 0.000109,
+        "2": 0.001273,
+        "3": 0.01212,
+        "4": 0.011565,
+        "5": 0.005453,
+        "6": 0.151396,
+        "7": 0.000119,
+        "8": 0.183745
+      },
+      "matrix_kernel_seconds": 0.023685,
+      "pc1_region_seconds": 0.183745,
+      "process_wall_seconds": 0.4190298339817673,
+      "wall_clock_method": "legacy timeout polling; unsuitable for speedup claims",
+      "parties": [
+        {
+          "peak_rss_bytes": 23019520,
+          "sent_mb": 11.7528
+        },
+        {
+          "peak_rss_bytes": 23085056,
+          "sent_mb": 11.7526
+        },
+        {
+          "peak_rss_bytes": 23232512,
+          "sent_mb": 11.7526
+        }
+      ],
+      "source_verification": "results/public-kernel-clock-v2/seed-17-density-0.1/pc1-check-sparse_grouped/verification-rounding-v2.json",
+      "source_verification_sha256": "8d364ea72d7ec90c611c080e26a146497ff70c9a2ce7fe425c5efbcd9d58c519",
+      "mpc_source_sha256": "afb5a8132a2f9bf907225494383a7545e032c9f64abd38cbaea7551db261058b",
+      "mpspdz_revision": "f5f0cd2433c61d464666cbae19da16ac197d7a75"
+    },
+    {
+      "seed": 17,
+      "variant": "sparse_scalar",
+      "status": "passed",
+      "loading_vector": [
+        -0.364455,
+        -0.0603533,
+        0.0233393,
+        0.00906563,
+        -0.334574,
+        0.0,
+        -0.0151434,
+        0.148909,
+        -0.348878,
+        0.00146198,
+        -0.54265,
+        -0.558905
+      ],
+      "eigenvalue": 1.74397,
+      "accuracy": {
+        "alignment": 0.9999999999726417,
+        "eigenvalue_relative_error": 1.5613898566407214e-06,
+        "relative_residual": 3.4849520291327475e-06,
+        "degenerate": false
+      },
+      "timers_seconds": {
+        "1": 0.00012,
+        "2": 0.001511,
+        "3": 0.012146,
+        "4": 0.011215,
+        "5": 0.00492,
+        "6": 0.134768,
+        "7": 0.000119,
+        "8": 0.166373
+      },
+      "matrix_kernel_seconds": 0.023361,
+      "pc1_region_seconds": 0.166373,
+      "process_wall_seconds": 0.41512979101389647,
+      "wall_clock_method": "legacy timeout polling; unsuitable for speedup claims",
+      "parties": [
+        {
+          "peak_rss_bytes": 22757376,
+          "sent_mb": 11.7528
+        },
+        {
+          "peak_rss_bytes": 22609920,
+          "sent_mb": 11.7526
+        },
+        {
+          "peak_rss_bytes": 22659072,
+          "sent_mb": 11.7526
+        }
+      ],
+      "source_verification": "results/public-kernel-clock-v2/seed-17-density-0.1/pc1-check-sparse_scalar/verification-rounding-v2.json",
+      "source_verification_sha256": "2b7da8dcde0ac7e8df9069e4fc002bf78b6d86d99453fc800b777952676e82da",
+      "mpc_source_sha256": "afb5a8132a2f9bf907225494383a7545e032c9f64abd38cbaea7551db261058b",
+      "mpspdz_revision": "f5f0cd2433c61d464666cbae19da16ac197d7a75"
+    },
+    {
+      "seed": 29,
+      "variant": "dense",
+      "status": "passed",
+      "loading_vector": [
+        0.0244942,
+        0.808553,
+        -0.0313139,
+        0.0350742,
+        -0.00172997,
+        0.364182,
+        0.422863,
+        -0.0165644,
+        -0.0334282,
+        -0.0647831,
+        -0.0380602,
+        -0.157956
+      ],
+      "eigenvalue": 2.22079,
+      "accuracy": {
+        "alignment": 0.9993415552490361,
+        "eigenvalue_relative_error": 0.00018868640330448272,
+        "relative_residual": 0.00510733761602699,
+        "degenerate": false
+      },
+      "timers_seconds": {
+        "1": 9.3e-05,
+        "2": 0.001351,
+        "3": 0.008173,
+        "4": 0.009743,
+        "5": 0.005171,
+        "6": 0.169879,
+        "7": 0.000125,
+        "8": 0.196947
+      },
+      "matrix_kernel_seconds": 0.017916,
+      "pc1_region_seconds": 0.196947,
+      "process_wall_seconds": 0.39693024998996407,
+      "wall_clock_method": "concurrent blocking waitpid; maximum party completion timestamp",
+      "parties": [
+        {
+          "peak_rss_bytes": 23183360,
+          "sent_mb": 8.94418
+        },
+        {
+          "peak_rss_bytes": 23347200,
+          "sent_mb": 8.94398
+        },
+        {
+          "peak_rss_bytes": 23576576,
+          "sent_mb": 8.94398
+        }
+      ],
+      "source_verification": "results/public-kernel-confirmation/seed-29-density-0.1/pc1-check-dense/verification-rounding-v2.json",
+      "source_verification_sha256": "59b51f0d3e73527202467c42af1a2fd28a009ca9922e8e2069b9d4acbed61a65",
+      "mpc_source_sha256": "afb5a8132a2f9bf907225494383a7545e032c9f64abd38cbaea7551db261058b",
+      "mpspdz_revision": "f5f0cd2433c61d464666cbae19da16ac197d7a75"
+    },
+    {
+      "seed": 29,
+      "variant": "sparse_dot",
+      "status": "passed",
+      "loading_vector": [
+        0.0244942,
+        0.808552,
+        -0.031312,
+        0.0350752,
+        -0.00172806,
+        0.364181,
+        0.422866,
+        -0.0165653,
+        -0.0334301,
+        -0.064786,
+        -0.0380592,
+        -0.157956
+      ],
+      "eigenvalue": 2.22081,
+      "accuracy": {
+        "alignment": 0.9993414371507139,
+        "eigenvalue_relative_error": 0.00017968229833640158,
+        "relative_residual": 0.005107795149895573,
+        "degenerate": false
+      },
+      "timers_seconds": {
+        "1": 9.9e-05,
+        "2": 0.001957,
+        "3": 0.004032,
+        "4": 0.003749,
+        "5": 0.005099,
+        "6": 0.140217,
+        "7": 0.000147,
+        "8": 0.156283
+      },
+      "matrix_kernel_seconds": 0.007781,
+      "pc1_region_seconds": 0.156283,
+      "process_wall_seconds": 0.378191333002178,
+      "wall_clock_method": "concurrent blocking waitpid; maximum party completion timestamp",
+      "parties": [
+        {
+          "peak_rss_bytes": 23052288,
+          "sent_mb": 8.44534
+        },
+        {
+          "peak_rss_bytes": 23478272,
+          "sent_mb": 8.44515
+        },
+        {
+          "peak_rss_bytes": 23347200,
+          "sent_mb": 8.44515
+        }
+      ],
+      "source_verification": "results/public-kernel-confirmation/seed-29-density-0.1/pc1-check-sparse_dot/verification-rounding-v2.json",
+      "source_verification_sha256": "6f49849a472ad21cc9b97052468f68e293fbb7e0e779d0671581103c21c0bc19",
+      "mpc_source_sha256": "afb5a8132a2f9bf907225494383a7545e032c9f64abd38cbaea7551db261058b",
+      "mpspdz_revision": "f5f0cd2433c61d464666cbae19da16ac197d7a75"
+    },
+    {
+      "seed": 29,
+      "variant": "sparse_grouped",
+      "status": "passed",
+      "loading_vector": [
+        0.0244942,
+        0.808552,
+        -0.0313139,
+        0.0350752,
+        -0.00172901,
+        0.36418,
+        0.422867,
+        -0.0165634,
+        -0.0334282,
+        -0.064784,
+        -0.0380592,
+        -0.157957
+      ],
+      "eigenvalue": 2.22078,
+      "accuracy": {
+        "alignment": 0.9993413933828696,
+        "eigenvalue_relative_error": 0.0001931884557885233,
+        "relative_residual": 0.0051079643345720415,
+        "degenerate": false
+      },
+      "timers_seconds": {
+        "1": 0.000125,
+        "2": 0.001433,
+        "3": 0.012653,
+        "4": 0.011841,
+        "5": 0.005906,
+        "6": 0.15987,
+        "7": 0.00023,
+        "8": 0.194147
+      },
+      "matrix_kernel_seconds": 0.024494000000000002,
+      "pc1_region_seconds": 0.194147,
+      "process_wall_seconds": 0.4230721670028288,
+      "wall_clock_method": "concurrent blocking waitpid; maximum party completion timestamp",
+      "parties": [
+        {
+          "peak_rss_bytes": 23085056,
+          "sent_mb": 11.7528
+        },
+        {
+          "peak_rss_bytes": 22986752,
+          "sent_mb": 11.7526
+        },
+        {
+          "peak_rss_bytes": 23265280,
+          "sent_mb": 11.7526
+        }
+      ],
+      "source_verification": "results/public-kernel-confirmation/seed-29-density-0.1/pc1-check-sparse_grouped/verification-rounding-v2.json",
+      "source_verification_sha256": "86ab21c3151b706f84051d7a930309383cc30102fe223c8b86e1f03a04cd6fbb",
+      "mpc_source_sha256": "afb5a8132a2f9bf907225494383a7545e032c9f64abd38cbaea7551db261058b",
+      "mpspdz_revision": "f5f0cd2433c61d464666cbae19da16ac197d7a75"
+    },
+    {
+      "seed": 29,
+      "variant": "sparse_scalar",
+      "status": "passed",
+      "loading_vector": [
+        0.0244913,
+        0.808556,
+        -0.031312,
+        0.0350733,
+        -0.00173187,
+        0.364183,
+        0.422856,
+        -0.0165634,
+        -0.033432,
+        -0.0647831,
+        -0.0380602,
+        -0.157958
+      ],
+      "eigenvalue": 2.22078,
+      "accuracy": {
+        "alignment": 0.9993418672746414,
+        "eigenvalue_relative_error": 0.0001931884557885233,
+        "relative_residual": 0.005106129352098104,
+        "degenerate": false
+      },
+      "timers_seconds": {
+        "1": 7.4e-05,
+        "2": 0.001545,
+        "3": 0.013239,
+        "4": 0.012299,
+        "5": 0.00566,
+        "6": 0.151985,
+        "7": 0.000147,
+        "8": 0.187329
+      },
+      "matrix_kernel_seconds": 0.025537999999999998,
+      "pc1_region_seconds": 0.187329,
+      "process_wall_seconds": 0.4024448749842122,
+      "wall_clock_method": "concurrent blocking waitpid; maximum party completion timestamp",
+      "parties": [
+        {
+          "peak_rss_bytes": 22642688,
+          "sent_mb": 11.7528
+        },
+        {
+          "peak_rss_bytes": 22609920,
+          "sent_mb": 11.7526
+        },
+        {
+          "peak_rss_bytes": 23592960,
+          "sent_mb": 11.7526
+        }
+      ],
+      "source_verification": "results/public-kernel-confirmation/seed-29-density-0.1/pc1-check-sparse_scalar/verification-rounding-v2.json",
+      "source_verification_sha256": "d7d06baf821e4a3b56f904a53e915a3dea62a18a5ac24ff6aa380a9cd85a1184",
+      "mpc_source_sha256": "afb5a8132a2f9bf907225494383a7545e032c9f64abd38cbaea7551db261058b",
+      "mpspdz_revision": "f5f0cd2433c61d464666cbae19da16ac197d7a75"
+    }
+  ]
+}
